@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>LIGHT HUB</title>
+
+<style>
+body{
+margin:0;
+font-family:Arial;
+background:linear-gradient(135deg,#ffb6e6,#ff69b4);
+text-align:center;
+color:white;
+}
+
+.box{
+margin:100px auto;
+width:420px;
+padding:35px;
+background:rgba(255,255,255,0.15);
+border-radius:25px;
+backdrop-filter:blur(10px);
+}
+
+h1{
+font-size:55px;
+text-shadow:0 0 10px hotpink;
+}
+
+button{
+display:block;
+width:280px;
+margin:15px auto;
+padding:15px;
+border:none;
+border-radius:12px;
+font-size:18px;
+cursor:pointer;
+font-weight:bold;
+}
+
+.paypal{background:#ff4da6;color:white;}
+.cashapp{background:#00d632;color:white;}
+.card{background:#ff99dd;color:white;}
+</style>
+</head>
+
+<body>
+
+<div class="box">
+
+<h1>💖 LIGHT HUB 💖</h1>
+
+<button onclick="window.location.href='https://paypal.me/nadiahashimi921'">
+PayPal
+</button>
+
+<button onclick="window.location.href='https://cash.app/$alikarimi1'">
+Cash App
+</button>
+
+<button>
+Card Payment (coming soon)
+</button>
+
+</div>
+
+</body>
+</html>
